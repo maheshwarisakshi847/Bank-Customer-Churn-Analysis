@@ -1,2 +1,3 @@
-# IBM-HR-Attrition-Analysis
-HR Attrition Analysis using Excel, SQL and Power BI
+# Bank Customer Churn Analysis
+
+Customer churn analysis using Excel, SQL and Power BI.
