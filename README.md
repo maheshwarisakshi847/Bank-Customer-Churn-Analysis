@@ -73,6 +73,8 @@ The dashboard helps explore customer churn across different segments, including 
 
 It also allows users to filter the data and understand how churn patterns change across customer groups.
 
+![Bank Customer Churn Dashboard](images/PowerBI.png)
+
 ## Key Findings
 
 Here are some of the important observations from my analysis:
